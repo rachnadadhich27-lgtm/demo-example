@@ -1,2 +1,2 @@
 # demo-example
-This is my example repo
+This is my example repo.
